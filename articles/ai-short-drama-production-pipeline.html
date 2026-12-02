@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Short-Drama Production Pipeline: Script to Publishable Episode | BluSky Studio</title>
+<meta name="description" content="How an AI short-drama episode actually gets made: gated script, dual review, character cards, 15-second chained generation, post-production kit, automated gates and frame checks. Post work is over half the job — plan for it.">
+<link rel="canonical" href="https://blvesky.github.io/bluesky-studio-site/articles/ai-short-drama-production-pipeline.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Short-Drama Production Pipeline: Script to Publishable Episode">
+<meta property="og:description" content="The full path from script to a publishable AI short-drama episode — and why post-production, not generation, eats most of the schedule.">
+<meta property="og:url" content="https://blvesky.github.io/bluesky-studio-site/articles/ai-short-drama-production-pipeline.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="../">BluSky <span>Studio</span></a>
+    <nav>
+      <a href="../services.html">Services</a>
+      <a href="../work.html">Work</a>
+      <a href="ai-video-app-billing-traps.html">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<article class="post">
+  <div class="kicker">Guides · Production</div>
+  <h1>How an AI short-drama episode is produced: the full pipeline</h1>
+  <div class="meta">BluSky Studio · Written from production of our Five毛团 cat series</div>
+
+  <p>Outsiders imagine AI short drama as one step: type a prompt, receive an episode. Teams inside the work know better — an industry production guide puts post-production (editing, color, voice, sound, subtitles) at over 50% of total project time, and generation is only the middle of the pipeline, not the whole of it. Here is the pipeline we run, stage by stage, with the gates that keep an episode from shipping half-checked.</p>
+
+  <h2>Stage 1: Script — gated before it costs anything</h2>
+  <p>The episode script must pass our <a href="90-point-script-gate.html">script gate</a> first: a verified benchmark, a declared hook formula, audited numbers, complete production metadata. A script that fails is rewritten at the cheapest possible stage — as text.</p>
+
+  <h2>Stage 2: Dual review — two independent reads</h2>
+  <p>Two reviewers score the script independently before production. On our second episode, review scored the draft 7.2 out of 10 and sent it back with nine required fixes — the most serious being a character behaving like a different character in a key scene. That catch cost an hour of rewriting. After generation, it would have cost the episode.</p>
+
+  <h2>Stage 3: Character cards locked</h2>
+  <p>Before generation, every character is frozen into a <a href="character-consistency-workflow.html">consistency card</a>: reference images, written appearance, signature items, personality, and the never-list of other characters' traits. Generation anchors to the card; review checks against the card.</p>
+
+  <h2>Stage 4: Generation in chained 15-second segments</h2>
+  <p>Episodes are generated in segments of about 15 seconds, each continuing from the previous segment's final frame so characters, lighting and space stay continuous. Our pilot episode is a 30-second, 8-shot cut with three of the five cats — a deliberate small scope to prove the chain before longer episodes (60–90 seconds) became the standard.</p>
+
+  <h2>Stage 5: The post-production kit</h2>
+  <p>Each episode's post work is assembled as a kit, not improvised: the voice track, the master audio mix, subtitle files in both ASS and SRT, and a shot book (a JSON record of every shot, its timing and its source segment). The assembly script builds the final cut from the kit, so a fix means rebuilding from parts — not hand-editing a flattened file.</p>
+
+  <h2>Stage 6: Automated gates, then human eyes</h2>
+  <p>The assembled episode runs an automated verification gate: residual motion (no frozen shots), static-area ratio, black frames, blur duration, letterboxing, clip reuse, audio continuity and subtitle integrity. Then frames are pulled — first, middle, last, and around every cut — and read by a human against the character cards. Only then is it a publishable episode. When a segment arrives in an unexpected length (a 25-second continuation instead of 15), the rule is simple: measure the real file, cut to the real overlap, never trust the plan over the probe.</p>
+
+  <h2>The lesson the pipeline teaches</h2>
+  <p>Generation is the loudest stage and the least of the work. The episodes that survive are the ones whose scripts were gated, whose characters were locked before they were rendered, and whose post-production was treated as a discipline rather than an afterthought. That is also why our <a href="../services.html">made-to-order service</a> prices finished clips instead of generations: the pipeline, not the prompt, is the product.</p>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    BluSky Studio · <a href="../">Home</a> · <a href="../services.html">Services</a> · <a href="../work.html">Work</a>
+  </div>
+</footer>
+</body>
+</html>

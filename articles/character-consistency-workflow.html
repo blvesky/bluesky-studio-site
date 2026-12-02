@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Character Consistency Workflow for AI Video Series | BluSky Studio</title>
+<meta name="description" content="The number-one complaint in AI video communities is character drift — a different face every episode. Our consistency-card workflow: lock the character before generation, anchor every shot to the card, and QA each frame against it.">
+<link rel="canonical" href="https://blvesky.github.io/bluesky-studio-site/articles/character-consistency-workflow.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Character Consistency Workflow for AI Video Series">
+<meta property="og:description" content="Lock the character before you generate: consistency cards, anchored keyframes, per-shot QA — the workflow behind our AI cat series.">
+<meta property="og:url" content="https://blvesky.github.io/bluesky-studio-site/articles/character-consistency-workflow.html">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="../">BluSky <span>Studio</span></a>
+    <nav>
+      <a href="../services.html">Services</a>
+      <a href="../work.html">Work</a>
+      <a href="ai-video-app-billing-traps.html">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<article class="post">
+  <div class="kicker">Guides · Production</div>
+  <h1>Character consistency: how we keep the same character in every shot</h1>
+  <div class="meta">BluSky Studio · The workflow behind the Five毛团 AI cat series</div>
+
+  <p>When we mined creator communities for the problems people complain about most, character consistency ranked first — ahead of cost, ahead of render time. The complaint is always the same story: episode one has a character, episode two has a stranger wearing their clothes. Faces drift, markings move, proportions change, and the audience notices before the creator does.</p>
+  <p>The root cause is procedural, not technical: most creators write a fresh prompt per shot and hope the model remembers. Models do not remember. Consistency has to be carried by artifacts, not by prompts. Here is the workflow we use on our own series.</p>
+
+  <h2>Step 1: Build a consistency card before any footage</h2>
+  <p>Every recurring character gets a card first — a single reference document that fixes: the approved front/side reference images, the exact color and marking description in words, proportions, signature items (a collar, a scar, a delivery backpack), and the personality traits that drive expressions and posture. On our cat series, each of the five cats has its own card: the pushy social one, the greedy daredevil, the slow-but-reliable one, the delivery-rider cat, and the fat orange chef. If a trait is not on the card, it does not go on screen.</p>
+
+  <h2>Step 2: Write the "never" list</h2>
+  <p>Half of consistency is negative space. Each card carries explicit red lines: traits that belong to <em>other</em> characters and must never leak into this one. In review, our single most expensive script error was exactly this — one cat delivering another cat's signature behavior in a key scene. The never-list is what the reviewer checks against, line by line.</p>
+
+  <h2>Step 3: Anchor every shot to the card, not to the previous prompt</h2>
+  <p>Each shot's keyframe is generated from the card's reference images, with the card's written description pasted verbatim — never paraphrased, never "improved" per shot. Paraphrase is drift: small wording changes compound across twenty shots into a different character. Continuation shots use the previous shot's final frame as the anchor, so motion chains stay coherent in 15-second segments.</p>
+
+  <h2>Step 4: QA frames against the card, not against your memory</h2>
+  <p>Before an episode is assembled, frames are pulled from the start, middle and end of every shot and compared side by side with the card: face, markings, proportions, signature items. A shot that fails is regenerated — the cost of regeneration is ours, and it is cheaper than an audience comment asking why the main character changed. This check is mechanical enough that it catches what tired eyes wave through.</p>
+
+  <h2>What this buys you</h2>
+  <ul>
+    <li>A character the audience can recognize in a thumbnail — the precondition for a series, as opposed to a pile of clips.</li>
+    <li>Reviews that check artifacts instead of taste: card versus frame is a yes/no question.</li>
+    <li>A reusable asset: the card survives model upgrades, because it lives outside any one generator.</li>
+  </ul>
+
+  <blockquote>Character consistency is one of the options built into our <a href="../services.html">Standard and Rush tiers</a> — one or two locked characters per clip, card included.</blockquote>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    BluSky Studio · <a href="../">Home</a> · <a href="../services.html">Services</a> · <a href="../work.html">Work</a>
+  </div>
+</footer>
+</body>
+</html>
